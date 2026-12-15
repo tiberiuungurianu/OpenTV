@@ -1,0 +1,11 @@
+OpenTV Home 1.8-dev-v35
+
+Sound Mode on the tested Vision handset reports Android key code 1030.
+With Smart Mode off, OpenTV consumes this key and redirects to Home
+when Android provides it to OpenTV Remote Controls. Enable the service
+in Android Accessibility after installation. With Smart Mode on the
+key passes through. Volume and mute are outside the filter.
+
+The APK was compiled for API 24 and signed with the same certificate
+as the distributed v32–v34 APKs. Firmware delivery to the accessibility
+service and blocked/unblocked playback behaviour require on-TV testing.

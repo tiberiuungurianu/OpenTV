@@ -1,0 +1,5 @@
+OpenTV Home 1.8-dev-v36
+
+Blocked remote shortcuts show the Smart Mode required message without
+starting the launcher or interrupting the activity on screen. Smart Mode
+still allows those remote events to pass through.

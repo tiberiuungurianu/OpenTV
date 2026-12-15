@@ -1,0 +1,4 @@
+Requests Bluetooth off at launcher startup and system boot, and if the
+adapter reports STATE_ON. A missing adapter is safe. Firmware handling
+of Bluetooth and the legacy headphone prompt requires an on-TV test.
+Includes the centred button and remote teaching menu from v39.

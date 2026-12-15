@@ -1,0 +1,42 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.opentvlab.home" android:versionCode="40" android:versionName="1.8-dev-v40">
+<uses-sdk android:minSdkVersion="24" android:targetSdkVersion="24"/>
+<uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+<!-- Granted later with: adb shell pm grant dev.opentvlab.home android.permission.WRITE_SECURE_SETTINGS -->
+<uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+<uses-permission android:name="android.permission.BLUETOOTH"/>
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+<application android:label="OpenTV Home" android:allowBackup="false" android:debuggable="true" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+<activity android:name=".Main" android:launchMode="singleTask" android:screenOrientation="landscape" android:exported="true" android:directBootAware="true">
+<intent-filter>
+<action android:name="android.intent.action.MAIN"/>
+<category android:name="android.intent.category.HOME"/>
+<category android:name="android.intent.category.DEFAULT"/>
+</intent-filter>
+<!-- Vision / CVTE Home key: MAIN + HOME + COMMON_HOME (ro.CVT_EN_COMMON_HOME_INTENT=1) -->
+<intent-filter>
+<action android:name="android.intent.action.MAIN"/>
+<category android:name="android.intent.category.HOME"/>
+<category android:name="android.intent.category.COMMON_HOME"/>
+<category android:name="android.intent.category.DEFAULT"/>
+</intent-filter>
+<intent-filter>
+<action android:name="android.intent.action.MAIN"/>
+<category android:name="android.intent.category.LAUNCHER"/>
+<category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+</intent-filter>
+</activity>
+<service android:name=".RemoteGuard" android:label="OpenTV Remote Controls"
+    android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:exported="true">
+<intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter>
+<meta-data android:name="android.accessibilityservice" android:resource="@xml/remote_guard"/>
+</service>
+<receiver android:name=".BluetoothOff" android:directBootAware="true" android:exported="false">
+<intent-filter>
+<action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+<action android:name="android.intent.action.BOOT_COMPLETED"/>
+<action android:name="android.bluetooth.adapter.action.STATE_CHANGED"/>
+</intent-filter>
+</receiver>
+</application>
+</manifest>

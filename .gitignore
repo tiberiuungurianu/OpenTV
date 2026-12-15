@@ -1,0 +1,16 @@
+.DS_Store
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env*
+local.properties
+*.idsig
+/home/*.apk
+/lab/*.apk
+*.log
+/evidence/
+/snapshots/
+/private/
+/home/tools/

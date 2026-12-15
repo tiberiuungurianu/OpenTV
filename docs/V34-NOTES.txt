@@ -1,0 +1,5 @@
+OpenTV Home 1.8-dev-v34
+
+The Home screen starts with one large, focused Back to TV button.
+Settings remains a smaller control. HDMI and USB no longer appear in
+the launcher or source menus. Physical input ports are unaffected.

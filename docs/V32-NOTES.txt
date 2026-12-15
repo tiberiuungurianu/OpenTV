@@ -1,0 +1,23 @@
+OpenTV Home 1.8-dev-v32 (versionCode 32)
+
+This source build starts from the supplied v30 source. The v31 source was
+unavailable, so differences specific to v31 have not been reconciled.
+
+Build with ./build.sh using Android SDK platform 24, build-tools 34 and a
+JDK with javac. Set ANDROID_HOME, KEYSTORE and KS_PASS locally. Use the
+keystore that signed the installed v31 APK (certificate CN=OpenTV Local
+Test for the supplied copy). Keep the signing key private.
+
+After installation, enable OpenTV Remote Controls under Android Settings
+> Accessibility. With Smart Mode off, test Aspect, Audio, Settings and
+SOURCE while watching TV. Confirm each returns to OpenTV without opening
+the vendor settings. Then turn on Smart Mode and check the same buttons
+pass through. Verify channel, volume and navigation work in both modes.
+The guard operates across apps when enabled. It only filters events
+Android delivers to the service. Firmware-handled controls and unmapped
+vendor key codes need testing on the device.
+
+Live TV no longer backgrounds OpenTV before trying the TV launch intents.
+The CVTE component in the source was absent on the tested Vision TV.
+If neither launch request is accepted, OpenTV shows its existing help
+message. A working tuner component remains to be verified.

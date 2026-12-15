@@ -1,0 +1,20 @@
+OpenTV Home 1.8-dev-v33 (versionCode 33)
+
+Based on the supplied v30 source and the later v32 source changes. The
+Back to TV tile now brings the existing CVTE TV activity forward using
+the TV_HOME intent captured during a stock Home → Home toggle. The ADB
+shell successfully brought this activity's existing task forward. The
+on-screen result and launch from an ordinary app still need verification.
+
+With Smart Mode off, a Home intent delivered while OpenTV is visible
+uses that same route. A Home intent delivered to an inactive OpenTV
+returns to the launcher. With Smart Mode on, the existing seven-press
+maintenance shortcut remains. The optional accessibility remote guard
+uses an explicit launch without the Home category so that it does not
+trigger the toggle when redirecting to the launcher.
+
+Build with ./build.sh using Android SDK platform 24, build-tools 34
+and a JDK with javac. Set ANDROID_HOME, KEYSTORE and KS_PASS locally.
+An in-place update must use the certificate of the currently installed
+APK. Enable OpenTV Remote Controls under Android Accessibility if you
+want key filtering, subject to which keys the firmware exposes.

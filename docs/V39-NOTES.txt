@@ -1,0 +1,5 @@
+Centres the TV icon and button title as a single group. The Android
+Teletext, TV/Radio and Captions codes are blocked in locked mode.
+Use Smart Mode > Settings > Teach remote buttons to map physical
+Vision buttons that use custom key codes, including MTS. The filter
+can only use key events delivered to OpenTV. Reset clears one mapping.

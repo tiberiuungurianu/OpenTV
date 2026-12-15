@@ -1,0 +1,6 @@
+OpenTV Home 1.8-dev-v38
+
+Settings includes a read-only bilingual guide for enabling ADB on
+Vision, connecting from a Mac and installing updates over the network.
+Includes the v37 remote shortcuts. MTS had no event in the supplied
+capture, so the existing standard media audio-track filter remains.

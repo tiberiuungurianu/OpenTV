@@ -1,0 +1,7 @@
+OpenTV Home 1.8-dev-v37
+
+Adds captured Vision shortcuts for Picture Mode (1029), Aspect (1040),
+Sleep (1046), and Android Media Record (130). Blocks them with Smart Mode
+off and displays a message over the current channel. Smart Mode on
+passes them through. MTS had no event in the supplied capture. The
+existing standard Media Audio Track filter remains in the build.
